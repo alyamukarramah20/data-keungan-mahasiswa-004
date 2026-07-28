@@ -1,0 +1,422 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Checkout | JIALYA HIJAB</title>
+
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+    <link rel="stylesheet"
+        href="assets/css/style.css">
+
+</head>
+
+<body class="bg-[#FFF8F5]">
+
+    <!-- ================= NAVBAR ================= -->
+
+    <header class="bg-white shadow-md sticky top-0 z-50">
+
+        <div class="max-w-7xl mx-auto px-6">
+
+            <div class="flex justify-between items-center h-20">
+
+                <a href="index.html"
+                    class="text-3xl font-bold text-[#9B6B5C]">
+
+                    JIALYA
+
+                </a>
+
+                <nav class="hidden md:flex gap-8">
+
+                    <a href="index.html">Home</a>
+
+                    <a href="menu.html">Produk</a>
+
+                    <a href="promo.html">Promo</a>
+
+                    <a href="about.html">Tentang</a>
+
+                    <a href="contact.html">Kontak</a>
+
+                </nav>
+
+                <a href="cart.html"
+                    class="text-[#9B6B5C] text-2xl">
+
+                    <i class="fa-solid fa-cart-shopping"></i>
+
+                </a>
+
+            </div>
+
+        </div>
+
+    </header>
+
+    <!-- ================= JUDUL ================= -->
+
+    <section class="text-center py-16">
+
+        <h1 class="text-5xl font-bold text-[#9B6B5C]">
+
+            Checkout
+
+        </h1>
+
+        <p class="text-gray-500 mt-3">
+
+            Lengkapi data berikut untuk menyelesaikan pesanan.
+
+        </p>
+
+    </section>
+
+    <!-- ================= FORM ================= -->
+
+    <section class="max-w-6xl mx-auto px-6 pb-20">
+
+        <div class="grid md:grid-cols-2 gap-10">
+
+            <!-- FORM -->
+
+            <div class="bg-white rounded-2xl shadow-lg p-8">
+
+                <h2 class="text-2xl font-bold mb-6 text-[#9B6B5C]">
+
+                    Data Pembeli
+
+                </h2>
+
+                <form id="checkout-form">
+
+                    <div class="mb-5">
+
+                        <label class="block mb-2 font-semibold">
+
+                            Nama Lengkap
+
+                        </label>
+
+                        <input
+                            type="text"
+                            required
+                            class="w-full border rounded-lg p-3">
+
+                    </div>
+
+                    <div class="mb-5">
+
+                        <label class="block mb-2 font-semibold">
+
+                            Nomor WhatsApp
+
+                        </label>
+
+                        <input
+                            type="tel"
+                            required
+                            class="w-full border rounded-lg p-3">
+
+                    </div>
+
+                    <div class="mb-5">
+
+                        <label class="block mb-2 font-semibold">
+
+                            Email
+
+                        </label>
+
+                        <input
+                            type="email"
+                            required
+                            class="w-full border rounded-lg p-3">
+
+                    </div>
+
+                    <div class="mb-5">
+
+                        <label class="block mb-2 font-semibold">
+
+                            Alamat Lengkap
+
+                        </label>
+
+                        <textarea
+                            rows="4"
+                            required
+                            class="w-full border rounded-lg p-3"></textarea>
+
+                    </div>
+
+                    <div class="mb-5">
+
+                        <label class="block mb-2 font-semibold">
+
+                            Metode Pembayaran
+
+                        </label>
+
+                        <select
+                            class="w-full border rounded-lg p-3">
+
+                            <option>Transfer Bank</option>
+
+                            <option>QRIS</option>
+
+                            <option>COD</option>
+
+                            <option>E-Wallet</option>
+
+                        </select>
+
+                    </div>
+
+                    <button
+                        type="submit"
+                        class="w-full bg-[#9B6B5C] text-white py-3 rounded-lg hover:bg-[#7E574B]">
+
+                        Buat Pesanan
+
+                    </button>
+
+                </form>
+
+            </div>
+
+            <!-- RINGKASAN -->
+
+            <div class="bg-white rounded-2xl shadow-lg p-8">
+
+                <h2 class="text-2xl font-bold mb-6 text-[#9B6B5C]">
+
+                    Ringkasan Pesanan
+
+                </h2>
+
+                <div class="flex justify-between mb-4">
+
+                    <span>Pashmina Premium</span>
+
+                    <span>Rp89.000</span>
+
+                </div>
+
+                <div class="flex justify-between mb-4">
+
+                    <span>Jumlah</span>
+
+                    <span>1</span>
+
+                </div>
+
+                <div class="flex justify-between mb-4">
+
+                    <span>Ongkir</span>
+
+                    <span>Gratis</span>
+
+                </div>
+
+                <hr class="my-5">
+
+                <div class="flex justify-between text-2xl font-bold">
+
+                    <span>Total</span>
+
+                    <span class="text-green-600">
+
+                        Rp89.000
+
+                    </span>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+        <!-- ================= FOOTER ================= -->
+
+    <footer class="bg-[#3F302B] text-white">
+
+        <div class="max-w-7xl mx-auto px-6 py-12">
+
+            <div class="grid md:grid-cols-3 gap-10">
+
+                <!-- Tentang -->
+
+                <div>
+
+                    <h2 class="text-2xl font-bold">
+
+                        JIALYA HIJAB
+
+                    </h2>
+
+                    <p class="mt-4 text-gray-300 leading-7">
+
+                        Terima kasih telah mempercayakan kebutuhan hijab
+                        Anda kepada JIALYA HIJAB. Kami selalu memberikan
+                        produk berkualitas dengan pelayanan terbaik.
+
+                    </p>
+
+                </div>
+
+                <!-- Menu -->
+
+                <div>
+
+                    <h3 class="text-xl font-semibold mb-4">
+
+                        Menu
+
+                    </h3>
+
+                    <ul class="space-y-3">
+
+                        <li>
+
+                            <a href="index.html"
+                                class="hover:text-gray-300">
+
+                                Home
+
+                            </a>
+
+                        </li>
+
+                        <li>
+
+                            <a href="menu.html"
+                                class="hover:text-gray-300">
+
+                                Produk
+
+                            </a>
+
+                        </li>
+
+                        <li>
+
+                            <a href="promo.html"
+                                class="hover:text-gray-300">
+
+                                Promo
+
+                            </a>
+
+                        </li>
+
+                        <li>
+
+                            <a href="about.html"
+                                class="hover:text-gray-300">
+
+                                Tentang
+
+                            </a>
+
+                        </li>
+
+                        <li>
+
+                            <a href="contact.html"
+                                class="hover:text-gray-300">
+
+                                Kontak
+
+                            </a>
+
+                        </li>
+
+                    </ul>
+
+                </div>
+
+                <!-- Kontak -->
+
+                <div>
+
+                    <h3 class="text-xl font-semibold mb-4">
+
+                        Hubungi Kami
+
+                    </h3>
+
+                    <p class="mb-3">
+
+                        <i class="fa-solid fa-phone mr-2"></i>
+
+                        +62 895-2080-6530
+
+                    </p>
+
+                    <p class="mb-3">
+
+                        <i class="fa-solid fa-envelope mr-2"></i>
+
+                        hello@jialyahijab.com
+
+                    </p>
+
+                    <p>
+
+                        <i class="fa-solid fa-location-dot mr-2"></i>
+
+                        Indonesia
+
+                    </p>
+
+                    <div class="flex gap-4 mt-6 text-2xl">
+
+                        <a href="#">
+                            <i class="fab fa-instagram"></i>
+                        </a>
+
+                        <a href="#">
+                            <i class="fab fa-facebook"></i>
+                        </a>
+
+                        <a href="#">
+                            <i class="fab fa-tiktok"></i>
+                        </a>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+            <hr class="my-8 border-white/20">
+
+            <div class="text-center text-gray-300">
+
+                © <span id="year"></span> JIALYA HIJAB. All Rights Reserved.
+
+            </div>
+
+        </div>
+
+    </footer>
+
+    <!-- ================= SCRIPT ================= -->
+
+    <script src="assets/js/script.js"></script>
+
+</body>
+
+</html>
